@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Virtual Friend AI Chatbot</title>
+    <!-- Include Bootstrap CSS for styling -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+    <div class="container">
+        <h1>Virtual Friend AI Chatbot</h1>
+        <div class="message">
+            
+            <!--- Show current time-->
+            <div class="timestamp">
+                🕒 <span id="current-timestamp"></span>
+            </div>
+            
+        </div>
+        <div id="chat"></div>
+        <form id="chat-form">
+            <input type="text" id="user-input" autocomplete="off" placeholder="Type your message..." required>
+            <button type="submit">Send</button>
+        </form>
+    </div>
+    <!-- Include javascript file -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <img src="{{ url_for('static', filename='images/logo.png') }}" 
+     alt="Chatbot Logo" 
+     class="chatbot-logo">
+</body>
+</html>
